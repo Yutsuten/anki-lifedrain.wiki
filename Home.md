@@ -6,7 +6,9 @@ please contact me and I'll add it!
 
 So go on and access the menu on the right to read details of what you want to know.
 
-## About how this add-on started...
+## Curiosity...
+
+How this add-on started...?
 
 This add-on was inspired on the add-on [Progress Bar](https://ankiweb.net/shared/info/2091361802) and the game [osu!](https://osu.ppy.sh/).
 
