@@ -15,11 +15,35 @@ def setup_shortcuts(lifedrain):
 
     def overview(shortcuts):
         shortcuts.append(tuple(['l', lifedrain.deck_settings])) # <-- Here!
+
+    addHook('reviewStateShortcuts', review)
+    addHook('overviewStateShortcuts', overview)
 ```
+
+### Changing a shortcut key
+
+If you just want to change the shortcut key, change the letter inside the single quotes.
+
+### Removing a shortcut key
 
 If you don't want the shortcut at all,
 you can comment out the whole line by putting an `#` at the beginning of the line.
 
-If you just want to change the shortcut key, change the letter inside the single quotes.
+Just be careful that if you comment out all lines of a function,
+you may get a syntax error.
+Add `pass` to the end of the function,
+or instead comment out the `addHook` call so the function is not called at all.
+
+```python
+def overview(shortcuts):
+    # shortcuts.append(tuple(['l', lifedrain.deck_settings]))
+    pass
+
+# OR
+
+# addHook('overviewStateShortcuts', overview)
+```
+
+### After editing...
 
 Save the file, restart Anki and you should be done!
