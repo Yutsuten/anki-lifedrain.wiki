@@ -1,7 +1,7 @@
 There is _still_ no UI for this, but still very easy.
 
 Open Anki, then the Addons dialog, select Life Drain, and press the button to see the files.  
-You'll have to edit the following lines:
+You'll have to edit the following lines on the `main.py`:
 
 ```python
 def setup_shortcuts(lifedrain):
