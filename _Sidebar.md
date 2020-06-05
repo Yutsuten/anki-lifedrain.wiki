@@ -1,6 +1,8 @@
 # INDEX
 [Home](Home)
 
+[About](About)
+
 ## Basic
 - [Global Settings](Global-Settings)
 - [Deck Settings](Deck-Settings)
