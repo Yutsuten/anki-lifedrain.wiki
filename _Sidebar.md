@@ -11,3 +11,5 @@
 
 ## Developers
 - [Integration with Hooks](Integration-with-Hooks)
+
+[About](About)
