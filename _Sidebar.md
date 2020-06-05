@@ -1,5 +1,5 @@
 # INDEX
-[Home](Home)
+[Home](Home) | [About](About)
 
 ## Basic
 - [Global Settings](Global-Settings)
@@ -11,5 +11,3 @@
 
 ## Developers
 - [Integration with Hooks](Integration-with-Hooks)
-
-[About](About)
