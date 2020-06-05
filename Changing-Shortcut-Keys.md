@@ -32,7 +32,7 @@ you can comment out the whole line by putting an `#` at the beginning of the lin
 Just be careful that if you comment out all lines of a function,
 you may get a syntax error.
 Add `pass` to the end of the function,
-or instead comment out the `addHook` call so the function is not called at all.
+or comment out the `addHook` call so the function is not called at all.
 
 ```python
 def overview(shortcuts):
