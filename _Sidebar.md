@@ -1,3 +1,5 @@
+[Home](Home)
+
 **Basic**
 - [Global Settings](Global-Settings)
 - [Deck Settings](Deck-Settings)
