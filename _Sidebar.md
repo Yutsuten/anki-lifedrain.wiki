@@ -1,4 +1,4 @@
-**INDEX**
+# INDEX
 
 [Home](Home)
 
