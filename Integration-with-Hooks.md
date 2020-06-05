@@ -1,7 +1,11 @@
 This add-on have some hooks that can be used by other add-ons.
 
+## Game over
+
 Whenever the life drops to 0, the hook `LifeDrain.gameOver` is triggered.
 You may use it in your add-on to make something interesting happen.
+
+## Recover
 
 And there is a method you can call using hook to recover (or drain) the user's life.
 It has 3 optional parameters:
