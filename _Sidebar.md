@@ -1,13 +1,13 @@
 # INDEX
 [Home](Home)
 
-**Basic**
+## Basic
 - [Global Settings](Global-Settings)
 - [Deck Settings](Deck-Settings)
 - [Shortcuts](Shortcuts)
 
-**Advanced**
+## Advanced
 - [Changing Shortcut Keys](Changing-Shortcut-Keys)
 
-**Developers**
+## Developers
 - [Integration with Hooks](Integration-with-Hooks)
