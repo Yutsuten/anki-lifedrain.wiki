@@ -1,4 +1,4 @@
-Access `Tools > Preferences`, then select the tab `Life Drain`, and you'll see this screen:
+Access `Tools > Preferences` (for Mac users, `Anki > Preferences`), then select the tab `Life Drain`, and you'll see this screen:
 
 ![Preferences](https://github.com/Yutsuten/anki-lifedrain/raw/master/screenshots/preferences.png)
 
