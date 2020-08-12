@@ -1,6 +1,7 @@
-Access `Tools > Preferences` (for Mac users, `Anki > Preferences`), then select the tab `Life Drain`, and you'll see this screen:
+Open the Add-ons dialog, select `Life Drain`, then click the button `Config`
+(Shortcut `Ctrl+L`).
 
-![Preferences](https://github.com/Yutsuten/anki-lifedrain/raw/master/screenshots/preferences.png)
+![Preferences](img/global_settings.png)
 
 - **Enable Life Drain**: Enable/disable the add-on without restarting Anki.
 - **Stop drain on answer shown**: Automatically stops the drain after answering a card.
@@ -11,3 +12,5 @@ Access `Tools > Preferences` (for Mac users, `Anki > Preferences`), then select 
 - **Style**: Allow selecting some custom style to the bar (not all options may work on your platform).
 - **Bar color**: The color of the bar.
 - **Text color**: If you chose to show text, you can select its color.
+- **Enable custom background color**: If checked, you can choose a background color for the bar on the next field.
+- **Background color**: If the checkbox above is checked, the color selected will be applied to the bar's background.

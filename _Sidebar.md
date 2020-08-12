@@ -4,6 +4,7 @@
 ## Basic
 - [Global Settings](Global-Settings)
 - [Deck Settings](Deck-Settings)
+- [Recover](Recover)
 - [Shortcuts](Shortcuts)
 
 ## Advanced

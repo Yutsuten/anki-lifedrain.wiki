@@ -1,48 +1,58 @@
 There is _still_ no UI for this, but still very easy.
 
-Open Anki, then the Addons dialog, select Life Drain, and press the button to see the files.  
+Open the Addons dialog, select Life Drain, and press the button View Files.
 You'll have to edit the following lines on the `main.py`:
 
 ```python
 def setup_shortcuts(lifedrain):
-    """Configures the shortcuts provided by the add-on.
-    Args:
-        lifedrain: A Lifedrain instance.
-    """
-    def review(shortcuts):
-        shortcuts.append(tuple(['p', lifedrain.toggle_drain]))  # <-- Here!
-        shortcuts.append(tuple(['l', lifedrain.deck_settings])) # <-- Here!
+    """Configures the shortcuts provided by the add-on."""
 
-    def overview(shortcuts):
-        shortcuts.append(tuple(['l', lifedrain.deck_settings])) # <-- Here!
+    # Global shortcuts
+    mw.applyShortcuts([tuple(['Ctrl+l', lifedrain.global_settings])])  # <-- Here!
 
-    addHook('reviewStateShortcuts', review)
-    addHook('overviewStateShortcuts', overview)
+    # State shortcuts
+    def state_shortcuts(state, shortcuts):
+        if state == 'review':
+            shortcuts.append(tuple(['p', lifedrain.toggle_drain]))   # <-- Here!
+            shortcuts.append(tuple(['l', lifedrain.deck_settings]))  # <-- Here!
+        elif state == 'overview':
+            shortcuts.append(tuple(['l', lifedrain.deck_settings]))  # <-- Here!
+
+    gui_hooks.state_shortcuts_will_change.append(state_shortcuts)
 ```
 
 ### Changing a shortcut key
 
 If you just want to change the shortcut key, change the letter inside the single quotes.
+The shortcuts are on the lines I marked with `Here!`.
 
 ### Removing a shortcut key
 
 If you don't want the shortcut at all,
-you can comment out the whole line by putting an `#` at the beginning of the line.
+you can comment it out by putting an `#` at the beginning of the line.
 
-Just be careful that if you comment out all lines of a function,
+Just be careful that if you comment out all lines of a function or a `if` block,
 you may get a syntax error.
-Add `pass` to the end of the function,
-or comment out the `addHook` call so the function is not called at all.
+Add `pass` to the end of the function or `if` block,
+or comment out the hook to the function itself so is not called at all.
 
 ```python
-def overview(shortcuts):
-    # shortcuts.append(tuple(['l', lifedrain.deck_settings]))
-    pass
+def state_shortcuts(state, shortcuts):
+    if state == 'review':
+        # shortcuts.append(tuple(['p', lifedrain.toggle_drain]))
+        # shortcuts.append(tuple(['l', lifedrain.deck_settings]))
+        pass
+    elif state == 'overview':
+        # shortcuts.append(tuple(['l', lifedrain.deck_settings]))
+        pass
 
 # OR
 
-# addHook('overviewStateShortcuts', overview)
+# gui_hooks.state_shortcuts_will_change.append(state_shortcuts)
 ```
+
+And don't break indentation!
+Keep the same number of spaces on the left as the original code or you *will* get a syntax error.
 
 ### After editing...
 
