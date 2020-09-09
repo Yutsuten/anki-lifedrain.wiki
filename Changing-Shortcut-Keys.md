@@ -1,4 +1,4 @@
-_Obs: If you are using Anki 2.1.21 or less, there is [only one shortcut that you can edit](https://github.com/Yutsuten/anki-lifedrain/blob/v2.1.0/lifedrain/main.py#L79)._
+_Obs: If you are using Anki 2.1.21 or older, there is [only one shortcut that you can edit](https://github.com/Yutsuten/anki-lifedrain/blob/v2.1.0/lifedrain/main.py#L79)._
 _The description bellow only applies for Anki 2.1.22+._
 
 There is _still_ no UI for this, but still very easy.
