@@ -1,3 +1,6 @@
+_Obs: If you are using Anki 2.1.21 or less, the **only shortcut available is P**._
+_The description bellow only applies for Anki 2.1.22+._
+
 Life Drain currently have 3 shortcuts: **Ctrl+L**, **L** and **P**.
 
 - Press **Ctrl+L** anywhere to open Life Drain's Global Settings.
