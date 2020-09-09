@@ -1,5 +1,5 @@
 _Obs: If you are using Anki 2.1.21 or less, the Global Settings is in the **last tab of your Preferences dialog**._
-_The description bellow applies for Anki 2.1.22+._
+_The description bellow only applies for Anki 2.1.22+._
 
 Open the Add-ons dialog, select `Life Drain`, then click the button `Config`
 (Shortcut `Ctrl+L`).
