@@ -19,7 +19,7 @@ Special action behavior (choices: `Drain life`, `Do nothing` and `Recover life`)
 - **Bury**: What to do when burying a card.
 - **Suspend**: What to do when suspending a card.
 
-Shortcuts (now you can set it usinusing UI!):
+Shortcuts (now you can set it using UI!):
 
 - **Global Settings**: Shortcut string to open the Global Settings.
 - **Deck Settings**: Shortcut string to open the Deck Settings.
