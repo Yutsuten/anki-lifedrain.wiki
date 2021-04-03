@@ -7,8 +7,5 @@
 - [Recover](Recover)
 - [Shortcuts](Shortcuts)
 
-## Advanced
-- [Changing Shortcut Keys](Changing-Shortcut-Keys)
-
 ## Developers
 - [Integration with Hooks](Integration-with-Hooks)

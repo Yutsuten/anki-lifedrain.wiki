@@ -2,12 +2,37 @@ _Obs: If you are using Anki 2.1.21 or older, the Global Settings is in the **las
 _The description bellow only applies for Anki 2.1.22+._
 
 Open the Add-ons dialog, select `Life Drain`, then click the button `Config`
-(Shortcut `Ctrl+L`).
+(Default shortcut `Ctrl+L`).
 
-![Preferences](img/global_settings.png)
+There are 2 tabs: `Basic` and `Bar Style`.
+
+### Basic
+
+![Global Settings - Basic](img/global_settings_basic.png)
 
 - **Enable Life Drain**: Enable/disable the add-on without restarting Anki.
 - **Stop drain on answer shown**: Automatically stops the drain after answering a card.
+
+Special action behavior (choices: `Drain life`, `Do nothing` and `Recover life`):
+
+- **Undo**: What to do when undoing a card.
+- **Bury**: What to do when burying a card.
+- **Suspend**: What to do when suspending a card.
+
+Shortcuts (now you can set it usinusing UI!):
+
+- **Global Settings**: Shortcut string to open the Global Settings.
+- **Deck Settings**: Shortcut string to open the Deck Settings.
+- **Pause**: Shortcut string to pause the drain.
+- **Recover**: Shortcut string to fully recover your life.
+
+There is no validation for your shortcut string, so edit with care!
+Invalid shortcuts, or already used shortcuts won't work.
+
+### Bar Style
+
+![Global Settings - Bar Style](img/global_settings_bar_style.png)
+
 - **Position**: Choose where to show the bar: `Top` or `Bottom`.
 - **Height**: The height of the bar, to make it bigger or smaller.
 - **Border radius**: Adds a rounded border to the bar.
