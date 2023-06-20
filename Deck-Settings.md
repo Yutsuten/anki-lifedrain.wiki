@@ -1,7 +1,7 @@
 _Obs: If you are using Anki 2.1.21 or older, the add-on's Deck Settings is in the **last tab of the builtin Deck Options**._
 _The description bellow only applies for Anki 2.1.22+._
 
-On the overview screen, click the Life Drain button (Default shortcut `L`).
+On the overview screen, click the Life Drain button (Default shortcut `Ctrl+L`).
 
 ![Overview](img/overview_deck_settings.png)
 
