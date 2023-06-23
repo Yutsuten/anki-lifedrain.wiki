@@ -7,6 +7,8 @@ You may use it in your add-on to make something interesting happen.
 
 ## Recover
 
+**This hook is broken in the latest version. May be removed if no one contact me and tell me they want it.**
+
 And there is a method you can call using hook to recover (or drain) the user's life.
 It has 3 optional parameters:
 1st is `increment` (boolean), True to recover (default) and False to drain.
