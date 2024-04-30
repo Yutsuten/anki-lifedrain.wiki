@@ -35,6 +35,7 @@ Invalid shortcuts, or already used shortcuts won't work.
 
 ![Global Settings - Bar Style](img/global_settings_bar_style.png)
 
+- **Invert bar movement**: Reduce life from left to right instead of right to left.
 - **Position**: Choose where to show the bar: `Top` or `Bottom`.
 - **Height**: The height of the bar, to make it bigger or smaller.
 - **Border radius**: Adds a rounded border to the bar.
@@ -53,7 +54,10 @@ Invalid shortcuts, or already used shortcuts won't work.
 
 - **Share drain across all decks**: Current life will be shared between all decks.
 - **Maximum life**: Time in seconds for the life bar go from full to empty.
-- **Recover**: Time in seconds that is recovered after answering a card.
+- **Answer recover**: Time in seconds that is recovered after answering a card.
+- **Full recover speed**: Amount to recover each second when clicking the "Recover" button in the deck overview screen. Negative values allowed.
+  Use 0 for the default behavior: instant recovery.
+  The recover will stop once life reaches 0, maximum, or when leaving deck overview screen.
 - **Enable damage**: Enable the damage feature. It will be triggered when answering with 'Again'.
 - **New cards**: Damage value on new cards.
 - **Learning cards**: Damage value on learning cards.

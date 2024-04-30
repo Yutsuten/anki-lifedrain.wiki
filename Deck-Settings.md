@@ -9,9 +9,13 @@ Then the following dialog will appear:
 
 ![Deck Settings - Basic](img/deck_settings_basic.png)
 
+- **Enable for this deck**: Enable/disable Life Drain for this deck.
 - **Maximum life**: The time in seconds for the life bar go from full to empty.
-- **Recover**: The time in seconds that is recovered after answering a card.
+- **Answer recover**: The time in seconds that is recovered after answering a card.
 - **Current life**: The current life, in seconds.
+- **Full recover speed**: Amount to recover each second when clicking the "Recover" button in the deck overview screen. Negative values allowed.
+  Use 0 for the default behavior: instant recovery.
+  The recover will stop once life reaches 0, maximum, or when leaving deck overview screen.
 
 ![Deck Settings - Damage](img/deck_settings_damage.png)
 
